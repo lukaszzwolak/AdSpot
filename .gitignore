@@ -1,0 +1,18 @@
+# global
+node_modules
+dist
+build
+.env
+.env.*.local
+.DS_Store
+
+# backend
+/backend/node_modules
+/backend/dist
+/backend/uploads
+/backend/.env
+
+# frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/.env
